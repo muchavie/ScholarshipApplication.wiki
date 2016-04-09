@@ -1,1 +1,1 @@
-### Securely gather applicant info and submit it to JVS.
+### Securely gather applicant info and submit it.
