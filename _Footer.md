@@ -1,1 +1,1 @@
-JVS Scholarship App
+Nonprofit Scholarship App
